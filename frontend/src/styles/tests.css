@@ -1,0 +1,35 @@
+.tests-page__list {
+  max-width: 850px;
+  border: 1px solid var(--color-line);
+  border-radius: 8px;
+  padding: 21px;
+  background: #fff;
+}
+
+.tests-page__list-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 19px;
+  color: #78847d;
+}
+
+.tests-page__list-heading h2 {
+  margin: 0;
+  color: var(--color-ink);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.tests-page__list-heading p {
+  margin: 4px 0 0;
+  color: var(--color-muted);
+  font-size: 11px;
+}
+
+@media (max-width: 600px) {
+  .tests-page__list {
+    padding: 16px;
+  }
+}

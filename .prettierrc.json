@@ -1,0 +1,24 @@
+{
+  "semi": true,
+  "tabWidth": 2,
+  "trailingComma": "es5",
+  "bracketSpacing": true,
+  "endOfLine": "lf",
+  "arrowParens": "always",
+  "overrides": [
+    {
+      "files": ["backend/**"],
+      "options": {
+        "singleQuote": false
+      }
+    },
+    {
+      "files": ["frontend/**"],
+      "options": {
+        "singleQuote": true,
+        "jsxSingleQuote": false,
+        "printWidth": 100
+      }
+    }
+  ]
+}

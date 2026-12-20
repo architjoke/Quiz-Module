@@ -1,0 +1,37 @@
+.test-result-page > .unavailable-state {
+  margin-bottom: 15px;
+}
+
+.test-result-page__sections {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.test-result-page__sections section {
+  min-height: 120px;
+  border: 1px solid var(--color-line);
+  border-radius: 8px;
+  padding: 17px;
+  background: #fff;
+}
+
+.test-result-page__sections h2 {
+  margin: 0;
+  color: #4c5661;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.test-result-page__sections p {
+  margin: 14px 0 0;
+  color: #858d96;
+  font-size: 11px;
+}
+
+@media (max-width: 650px) {
+  .test-result-page__sections {
+    grid-template-columns: 1fr;
+  }
+}

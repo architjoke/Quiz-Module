@@ -1,0 +1,135 @@
+.dashboard-page > .unavailable-state {
+  margin-bottom: 17px;
+}
+
+.dashboard-page__metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 19px;
+}
+
+.dashboard-page__metric {
+  display: grid;
+  min-height: 118px;
+  grid-template-columns: 33px 1fr;
+  align-content: start;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid var(--color-line);
+  border-radius: 8px;
+  padding: 17px;
+  background: #fff;
+}
+
+.dashboard-page__metric-icon {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  grid-row: span 2;
+  place-items: center;
+  border-radius: 7px;
+  color: #547367;
+  background: #edf4f1;
+}
+
+.dashboard-page__metric-label {
+  color: #707985;
+  font-size: 11px;
+}
+
+.dashboard-page__metric > strong {
+  color: var(--color-ink);
+  font-size: 21px;
+  font-weight: 550;
+  line-height: 1;
+}
+
+.dashboard-page__columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.dashboard-page__panel,
+.dashboard-page__list-panel {
+  min-width: 0;
+  border: 1px solid var(--color-line);
+  border-radius: 8px;
+  padding: 19px;
+  background: #fff;
+}
+
+.dashboard-page__panel {
+  min-height: 175px;
+}
+
+.dashboard-page__panel-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  color: #738077;
+}
+
+.dashboard-page__panel-heading h2 {
+  margin: 5px 0 0;
+  color: var(--color-ink);
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.dashboard-page__panel > p {
+  margin: 12px 0 15px;
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.dashboard-page__columns--secondary {
+  margin-bottom: 0;
+}
+
+.dashboard-page__list-panel {
+  min-height: 127px;
+}
+
+.dashboard-page__list-panel .dashboard-page__panel-heading {
+  align-items: center;
+}
+
+.dashboard-page__list-panel .dashboard-page__panel-heading h2 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.dashboard-page__list-panel .dashboard-page__empty {
+  margin: 15px 0 10px;
+  color: #838b95;
+  font-size: 11px;
+}
+
+.dashboard-page__list-panel .text-link {
+  font-size: 11px;
+}
+
+@media (max-width: 700px) {
+  .dashboard-page__metrics,
+  .dashboard-page__columns {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-page__metrics {
+    gap: 9px;
+  }
+
+  .dashboard-page__metric {
+    min-height: 78px;
+  }
+
+  .dashboard-page__columns {
+    gap: 11px;
+  }
+}

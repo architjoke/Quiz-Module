@@ -1,0 +1,36 @@
+.study-topic-page__breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 23px;
+  color: #8a929b;
+  font-size: 11px;
+}
+
+.study-topic-page__breadcrumb a {
+  color: #65716d;
+  text-decoration: none;
+}
+
+.study-topic-page__breadcrumb a:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+
+.study-topic-page__reader {
+  max-width: 780px;
+  border: 1px solid var(--color-line);
+  border-radius: 8px;
+  padding: 23px;
+  background: #fff;
+}
+
+.study-topic-page__reader .button {
+  margin-top: 18px;
+}
+
+@media (max-width: 600px) {
+  .study-topic-page__reader {
+    padding: 17px;
+  }
+}

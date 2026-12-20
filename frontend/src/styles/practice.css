@@ -1,0 +1,56 @@
+.practice-page__filter-panel,
+.practice-page__questions {
+  border: 1px solid var(--color-line);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.practice-page__filter-panel {
+  padding: 21px;
+}
+
+.practice-page__panel-title h2 {
+  margin: 0;
+  color: var(--color-ink);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.practice-page__panel-title p {
+  margin: 4px 0 17px;
+  color: var(--color-muted);
+  font-size: 11px;
+}
+
+.practice-page__filters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.practice-page__help {
+  margin: 11px 0 0;
+  color: #838b94;
+  font-size: 10px;
+}
+
+.practice-page__questions {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 14px;
+  padding: 21px;
+}
+
+@media (max-width: 650px) {
+  .practice-page__filters {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .practice-page__filter-panel,
+  .practice-page__questions {
+    padding: 16px;
+  }
+}
